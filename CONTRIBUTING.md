@@ -11,8 +11,9 @@ Thank you for your interest in contributing to **PaperMindAI**! Whether you are 
 - [Local Development Setup](#local-development-setup)
 - [Branch & Commit Conventions](#branch--commit-conventions)
 - [Code Quality & Testing Checks](#code-quality--testing-checks)
-- [Pull Request Process](#pull-request-process)
 - [Finding Issues to Work On](#finding-issues-to-work-on)
+- [Issue Selection & Assignment Workflow](#issue-selection--assignment-workflow)
+- [Pull Request Process](#pull-request-process)
 
 ---
 
@@ -154,11 +155,32 @@ npm run build
 
 ## Pull Request Process
 
-1. Ensure your branch is up to date with `upstream`.
-2. Keep PRs focused and well-scoped; link the related issue (`Closes #123`).
-3. Fill out the [Pull Request Template](.github/PULL_REQUEST_TEMPLATE.md).
-4. Ensure all GitHub Actions CI checks pass (`Backend Lint & Test` and `Frontend Typecheck, Test & Build`).
-5. Respond to maintainer review feedback promptly.
+## Pull Request Process
+
+Before opening a Pull Request, ensure that:
+
+1. The issue has been assigned to you by a maintainer.
+2. Your implementation follows the approved approach or subsequent maintainer guidance.
+3. Your branch is up to date with the latest changes from the main repository.
+4. Your changes are focused and limited to the assigned issue.
+5. You have run the relevant backend and frontend checks locally.
+
+When opening a Pull Request:
+
+1. Fill out the [Pull Request Template](.github/PULL_REQUEST_TEMPLATE.md).
+2. Clearly describe the changes and their purpose.
+3. Reference the assigned issue using `Closes #<issue-number>` or an appropriate issue reference.
+4. Provide relevant screenshots or test results when applicable.
+5. Ensure all GitHub Actions CI checks pass.
+
+After submitting your PR:
+
+- Respond to maintainer review feedback and push necessary corrections.
+- Avoid opening additional issue-related PRs while your current contribution is still under review, unless a maintainer approves otherwise.
+- Do not merge your own PR. Wait for maintainer review and approval.
+- Maintainers will decide when a PR is ready to merge.
+
+PRs that do not follow the repository's contribution and assignment workflow may be asked to make corrections or may not be considered for merging.
 
 ---
 
@@ -166,3 +188,53 @@ npm run build
 
 - Look for issues labeled **`good first issue`** if you are new to the codebase.
 - Browse [docs/ROADMAP.md](docs/ROADMAP.md) for curated beginner, intermediate, and advanced contribution ideas across Backend, AI/ML, Frontend, Testing, and Documentation.
+
+## Issue Selection & Assignment Workflow
+
+To ensure fair contribution opportunities, avoid duplicate work, and maintain smooth coordination, all contributors must follow this workflow before starting an issue.
+
+### Step 1: Find an Issue
+
+- Browse the open issues in the repository.
+- Look for issues labeled `good first issue`, `help wanted`, or other relevant labels.
+- Read the complete issue description, requirements, and acceptance criteria before expressing interest.
+
+### Step 2: Express Interest
+
+Before starting any implementation, comment on the issue with:
+
+1. A brief statement expressing your interest in working on the issue.
+2. Your understanding of the problem.
+3. Your proposed implementation approach.
+4. Any relevant technical considerations or questions.
+
+### Step 3: Wait for Maintainer Approval and Assignment
+
+- Do not start implementation or submit a PR until a maintainer has reviewed your proposed approach and assigned the issue to you.
+- Assignment confirms that the issue is reserved for you.
+- Maintainers may request modifications to your proposed approach before approving the work.
+- Expressing interest does not guarantee assignment.
+
+### Step 4: Work on One Issue at a Time
+
+- Each contributor should actively work on only one assigned issue at a time.
+- Complete the implementation and address review feedback on your current PR before requesting another issue.
+- If you are blocked or unable to continue, inform the maintainer.
+- Do not start working on multiple assigned issues simultaneously without prior maintainer approval.
+
+### Step 5: Submit Your Pull Request
+
+- Create a focused PR addressing the assigned issue.
+- Reference the assigned issue in the PR description using `Closes #<issue-number>` or an appropriate reference.
+- Follow the repository's PR template and testing requirements.
+- Respond to review feedback and make requested changes.
+
+### Important Guidelines
+
+- Issues are assigned based on the quality and feasibility of the proposed approach and maintainer approval.
+- Do not submit unsolicited PRs for issues assigned to other contributors.
+- Multiple contributors must not independently implement the same issue unless explicitly coordinated by a maintainer.
+- Maintainers reserve the right to close duplicate, unapproved, or out-of-scope PRs.
+- Maintainers may unassign an issue if a contributor is inactive or does not communicate progress.
+
+**Remember:** Comment first, explain your approach, wait for approval and assignment, and only then start coding.
